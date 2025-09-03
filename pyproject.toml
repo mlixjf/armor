@@ -1,0 +1,22 @@
+[project]
+name = "armor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "duosan", email = "daxiawxy@icloud.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.116.1",
+    "pydantic-settings>=2.10.1",
+    "sqlalchemy>=2.0.43",
+    "uvicorn>=0.35.0",
+]
+
+[project.scripts]
+armor = "armor:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
